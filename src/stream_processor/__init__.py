@@ -1,0 +1,1 @@
+"""Stream processor package for Variant 6 (Employee records)."""

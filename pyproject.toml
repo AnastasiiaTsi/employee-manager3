@@ -1,22 +1,16 @@
 [build-system]
-requires = ["setuptools>=70"]
+requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "stream-processor"
+name = "stream_processor"
 version = "0.1.0"
-description = "Stream processing lab project"
-requires-python = ">=3.11"
-dependencies = []
-
-[project.optional-dependencies]
-test = ["pytest"]
-
-[project.scripts]
-stream-processor = "stream_processor.main:main"
+description = "Streaming data processing pipeline for employee records (Lab 03, Variant 6)"
+requires-python = ">=3.10"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.pytest.ini_options]
+pythonpath = ["src"]
 testpaths = ["tests"]
