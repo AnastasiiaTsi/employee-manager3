@@ -1,0 +1,11 @@
+employee_id,name,position,department,salary
+1,Anna Koval,Developer,IT,25000
+2,Oleh Melnyk,QA Engineer,IT,18000
+3,Iryna Bondar,Manager,Management,30000
+4,Andrii Shevchenko,Developer,IT,27000
+5,Maria Boyko,Accountant,Finance,20000
+6,Taras Hnatiuk,Accountant,Finance,19000
+7,Invalid Employee,Unknown,IT,error
+8,Petro Novak,Developer,IT,22000
+9,,Developer,IT,21000
+10,Oksana Lysenko,HR,HR,-5000
